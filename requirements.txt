@@ -1,0 +1,4 @@
+pypresence>=2.1.2
+pywin32>=306
+winrt-Windows.Media.Control>=3.2.1
+yandex-music>=3.0.0
