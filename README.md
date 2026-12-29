@@ -68,3 +68,7 @@ powershell -ExecutionPolicy Bypass -File .\remove_watcher.ps1
 - `ym_watcher.py` следит за процессом Яндекс Музыки и запускает/останавливает `ym_rpc.py`.
 
 Это обычный Rich Presence через локальный Discord IPC, а не selfbot и не бот-аккаунт.
+
+## Лицензия
+
+[MIT](LICENSE)
